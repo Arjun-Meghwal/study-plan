@@ -1,0 +1,123 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: rgb(205, 200, 200);
+    color: rgb(41, 41, 207);
+    line-height: 1.5rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Navbar style */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #0f118a;
+    padding: 0.4rem 1rem;
+    margin: 0.2rem;
+}
+
+/* Logo image */
+.navbar img {
+    height: 60px;
+    border-radius: 3rem;
+    margin: 0.3rem;
+}
+
+/* Sub-navbar */
+.sub-navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 0.4rem 0;
+    margin: 0;
+    background: #d10e0ee1;
+    color: #10d766;
+    font-weight: bold;
+}
+
+.sub-navbar a {
+    text-decoration: none;
+    color: #ffffff;
+    padding: 0.4rem 0.8rem;
+    transition: background 0.3s;
+}
+
+.sub-navbar a:hover {
+    border-radius: 4px;
+}
+
+/* Section card */
+.section-card {
+    padding: 0.7rem;
+    margin-bottom: 0.4rem;
+    margin-top: 0.5rem;
+    display: grid;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Task section */
+.section-task h2 {
+    text-align: center;
+    margin-bottom: 1rem;
+}
+.section-card h2{
+    text-align: center;;
+}
+
+/* Task input area */
+.task-inputs {
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.task-inputs input {
+    padding: 0.5rem 0.8rem;
+    font-size: 1rem;              
+    border: 1.5px solid;
+    border-radius: 4px;
+}
+
+.section-task button {
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    font-size: 1rem;
+    border-radius: 4px;
+}
+
+.goal-form {
+    display: grid;
+}
+
+.goal-inputs {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    margin: 0.4rem;
+    padding: 0.5rem 0.2rem;
+}
+.goal-inputs input{
+    padding: 0.5rem 0.6rem;
+    font-size: 1rem;
+    border: 1px solid;
+    border-radius: 5px;
+    width: 100%;
+    box-sizing: border-box;
+}
+.goal-inputs button{
+     padding: 0.5rem 1rem;
+    cursor: pointer;
+    font-size: 1rem;
+    border-radius: 4px;
+
+}
+ 
+
